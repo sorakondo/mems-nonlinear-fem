@@ -1,0 +1,4 @@
+overrides:
+  "slidev-addon-swiss>slidev-theme-swiss": "file:vendor/slidev-theme-swiss-0.1.0.tgz"
+allowBuilds:
+  playwright-chromium: true

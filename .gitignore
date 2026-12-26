@@ -1,0 +1,9 @@
+result
+result-*
+.direnv/
+build/
+output/
+__pycache__/
+slidev/node_modules/
+slidev/dist/
+slidev/*.pdf

@@ -1,0 +1,257 @@
+body {
+  --swiss-paper: #fff;
+  --swiss-slide-padding-x: 48px;
+  --swiss-slide-padding-y: 24px;
+  --swiss-font-body: Inter, "Noto Sans JP", "Noto Sans CJK JP", sans-serif;
+  --swiss-font-display: "Inter Tight", var(--swiss-font-body);
+}
+
+.slidev-layout.default .default__header { margin-bottom: 14px }
+.slidev-layout.default .swiss-eyebrow { font-size: 15px }
+.slidev-layout.default h1 { font-size: 34px; line-height: 1.35; margin: 0 }
+.slidev-layout.default .is-side h1 { line-height: 1.5; text-wrap: pretty }
+.stage {
+  display: flex;
+  height: 305px;
+  flex-direction: column;
+  justify-content: center;
+  gap: 16px;
+  font-size: 19px;
+}
+.is-side .stage { height: 340px }
+.slidev-layout .stage :is(p, .katex-display, pre, .slidev-code-wrapper) { margin: 0 }
+.stage .katex-display { font-size: 22px }
+.slidev-page .lesson.swiss-key-message {
+  text-align: left;
+  position: absolute;
+  left: 48px;
+  right: 48px;
+  top: 441px;
+  text-wrap: pretty;
+  max-width: none;
+  margin: 0;
+  font: 500 18px/1.55 var(--swiss-font-body);
+  letter-spacing: 0;
+}
+.slidev-layout table.labtable {
+  width: 100%;
+  margin: 0;
+  font-size: 18px;
+  line-height: 1.45;
+  font-variant-numeric: tabular-nums;
+}
+.slidev-layout .labtable td { padding: 9px 10px; text-align: left; border-bottom: 1px solid #bbb }
+.labtable tr:first-child td { font-weight: 700; border-color: var(--swiss-line) }
+.labtable td:first-child { padding-left: 0 }
+.labtable.compact td { padding-block: 5px }
+.labtable td code { font: 16px "JetBrains Mono", monospace; background: none; padding: 0 }
+.ask { font: bold 32px/1.8 var(--swiss-font-display) }
+
+.slidev-layout .swiss-content { position: static }
+.slidev-layout .is-side > .lesson { grid-area: auto !important }
+.slidev-layout.cover { padding-bottom: 76px }
+.slidev-layout.cover .cover__lead { grid-column: 1 / 9 }
+.slidev-layout.cover .cover-links { display: flex; align-items: center; gap: 24px; font-size: 16px; line-height: 1.4 }
+.slidev-layout.cover .cover-links > div { display: grid; gap: 8px }
+.slidev-layout.cover .cover-qr { display: grid; justify-items: center; gap: 4px; font-size: 13px }
+.slidev-layout.cover .cover-links img { width: 111px; height: 111px; image-rendering: pixelated }
+.slidev-layout.default .is-side h1 { font-size: 29px; line-break: strict }
+
+/* ページ番号は表紙以外は slide-top.vue で共通表示する。 */
+.slidev-layout.default .default__page { display: none }
+.slidev-layout.cover .cover__head { margin-right: 260px }
+
+/* 章の問いを目次と章扉で共有する。 */
+.slidev-page .slidev-layout.section .section__head { margin-right: 260px; width: auto }
+.slidev-page .slidev-layout.section .section__body { align-content: center; align-items: center }
+.slidev-page .slidev-layout.section .section__title { font-size: 44px; line-height: 1.3 }
+.slidev-page .slidev-layout.section .chapter-topic { font-size: 23px; line-height: 1.65; margin-top: 20px; text-wrap: balance }
+.slidev-page .slidev-layout.toc .swiss-toc__list { margin-top: 18px }
+.slidev-page .slidev-layout.toc .swiss-toc__link { padding: 11px 0; font-size: 19px; line-height: 1.5 }
+.slidev-page .slidev-layout.toc .swiss-toc__label { font-size: 19px }
+.slidev-page .slidev-layout .swiss-two-cols__col { font-size: 18px }
+.slidev-page .slidev-layout .swiss-two-cols__col .katex-display { font-size: 18px; margin: 0 }
+.slidev-page .slidev-layout.qa > .swiss-rule { margin-top: 27px }
+.slidev-page .slidev-layout.qa .swiss-qa__title { font-size: 31px }
+.slidev-page .slidev-layout.qa .swiss-qa__q { font-size: 54px }
+.slidev-page .slidev-layout.qa .swiss-qa__question { margin-top: 10px }
+.slidev-page .slidev-layout.qa .swiss-qa__body { padding-bottom: 106px }
+.slidev-page .slidev-layout.qa .swiss-qa__answer { grid-column: 1 / 13; font: 400 19px/1.5 var(--swiss-font-body); letter-spacing: normal }
+.swiss-qa__text { width: 100% }
+.swiss-qa__text .katex-display { margin: 14px 0 }
+.slidev-page .slidev-layout.end .end__main { margin-bottom: 75px }
+.slidev-page .slidev-layout.end .end__message { font-size: 75px }
+.slidev-page .slidev-layout.end .end__note { max-width: none; font-size: 18px }
+
+.slidev-page .slidev-layout.toc .swiss-toc__item { padding: 2px 0 }
+
+.slidev-page .slidev-layout .swiss-code__lead { margin: 8px 0 }
+.swiss-code__lead .katex-display, .swiss-code__text .katex-display { margin: 6px 0; font-size: 19px }
+.swiss-code__text .katex-display { font-size: 16px }
+.slidev-page .slidev-layout .swiss-code { height: 363px }
+.slidev-page .slidev-layout .swiss-code__pane { align-self: center }
+.slidev-page .slidev-layout .swiss-code-window pre.slidev-code { font: 16px/1.55 "JetBrains Mono", monospace !important; padding: 9px !important }
+.slidev-page .slidev-layout .swiss-code__lead .labtable td { padding-block: 5px }
+.slidev-page .slidev-layout .swiss-code-steps__item { padding-block: 6px }
+.slidev-page .slidev-layout .swiss-code-steps__text { font-size: 16px }
+.slidev-page .slidev-layout .swiss-statement__title { font-size: 48px; line-height: 1.35; white-space: pre-line }
+.slidev-page .slidev-layout .swiss-steps__title { font-size: 21px }
+.slidev-page .slidev-layout .swiss-steps__description { font-size: 17px }
+
+.slidev-page .slidev-layout .swiss-code-steps { --swiss-code-steps-dim: .75 }
+.slidev-page .slidev-layout .swiss-code-steps__text { color: var(--swiss-ink) }
+.slidev-page .slidev-layout .swiss-code-window__file { font-size: 13px }
+.slidev-page .slidev-layout .swiss-two-cols__col .labtable { font-size: 16px; line-height: 1.4 }
+.slidev-page .slidev-layout .swiss-two-cols__col .labtable td { padding: 8px 6px }
+.slidev-page .slidev-layout .swiss-qa__answer { text-align: left }
+.slidev-page .slidev-layout .swiss-qa__title { text-wrap: balance }
+.slidev-page .slidev-layout .swiss-qa__body { align-content: center }
+.slidev-page .slidev-layout .swiss-compare__lead { margin-top: 18px }
+.slidev-page .slidev-layout .swiss-compare__caption { font-size: 17px }
+.slidev-page .slidev-layout .swiss-statement__title { max-width: none }
+.slidev-page .slidev-layout .swiss-statement__subtitle { font-size: 21px }
+.slidev-page .slidev-layout .swiss-steps__items { font-size: 16px }
+
+.slidev-page .slidev-layout.end .end__inner > .swiss-rule { margin-top: 27px; margin-right: 0 }
+.slidev-page .slidev-layout.end .end__main { max-width: 100% }
+.slidev-page .slidev-layout.end .ask { margin-bottom: 15px; line-height: 1.55 }
+.slidev-page .slidev-layout .swiss-feature-list li > span { font-size: 17px; line-height: 1.45 }
+.slidev-page .slidev-layout .swiss-feature-list li > strong { font-size: 21px }
+.slidev-page .slidev-layout .swiss-code-window .line.dishonored { opacity: .62 !important; filter: none !important }
+.slidev-page .slidev-layout .swiss-code-window :has(.dishonored) .line.highlighted { background: #eee8f7 }
+
+/* 右端の目次の目印は、閉じているときも控えめに表示する。 */
+.swiss-toc-drawer:not(:hover):not(:focus-within) .swiss-toc-drawer__grip {
+  opacity: 0.15;
+}
+
+.slidev-layout.default .stage > table {
+  width: 100%;
+  font-size: 16px;
+  line-height: 1.4;
+}
+.slidev-layout.default .stage > table :is(td, th) { padding: 5px 8px; text-align: left }
+.slidev-layout.default .stage > table :is(td, th):first-child { white-space: nowrap }
+.slidev-layout.default .stage > :is(ol, ul) li { font-size: 19px; line-height: 1.65; margin: 4px 0 }
+.slidev-layout.default .stage > :is(ol, ul) { padding-inline-start: 2em }
+
+.slidev-layout .duffing > p { margin: 0; font-size: 19px }
+.duffing .katex-display { margin: 8px 0 12px; font-size: 22px }
+.duffing-figures {
+  display: grid;
+  grid-template-columns: 5fr 6fr;
+  gap: 20px;
+}
+.duffing-figures figure {
+  display: grid;
+  justify-items: center;
+  gap: 6px;
+  margin: 0;
+  padding: 10px;
+  border: 1px solid #e5e0ed;
+}
+.duffing-figures figcaption { font-size: 17px; font-weight: 700 }
+.duffing-figures :is(svg, img) { display: block; width: 100%; height: 196px; object-fit: contain }
+.slidev-layout .duffing ul { margin: 14px 0 0; font-size: 18px }
+
+.slidev-layout .duffing-figures svg text { font-size: 18px }
+
+/* コードブロックの背景を薄いグレーにする。 */
+.slidev-layout pre.slidev-code,
+.slidev-layout .slidev-code-wrapper pre.slidev-code {
+  background: #f3f3f3 !important;
+}
+
+/* クリックで強調中の行に背景を敷く。全行を表示する段階では敷かない。 */
+.slidev-layout pre.slidev-code:has(.dishonored, .slidev-code-dishonored) .line:is(.highlighted, .slidev-code-highlighted) {
+  display: inline-block;
+  width: 100%;
+  background: #e7defa;
+}
+
+/* 数式の行ハイライト。注目行はアクセント色で強調し、他行は控えめに暗くする。 */
+.slidev-katex-wrapper .mord.highlighted,
+.slidev-katex-wrapper .mbin.highlighted,
+.slidev-katex-wrapper .mrel.highlighted,
+.slidev-katex-wrapper .mopen.highlighted,
+.slidev-katex-wrapper .mclose.highlighted,
+.slidev-katex-wrapper .mop.highlighted {
+  color: #6333CC;
+}
+.slidev-katex-wrapper .dishonored {
+  opacity: 0.45;
+}
+
+
+/* 非線形性の要因：二つの要因を左右に大きく示す。 */
+.nl-factors { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; margin-top: 28px }
+.nl-factors > div { padding: 22px 20px; border-top: 4px solid #6333CC; background: #f7f5fa }
+.slidev-layout .nl-factors h2 { margin: 0 0 14px; font-size: 32px; line-height: 1.35 }
+.slidev-layout .nl-factors p { margin: 0; font-size: 23px; line-height: 1.65 }
+.slidev-layout .nl-factors .katex-display { margin: 26px 0; font-size: 21px }
+
+/* 非線形解析への拡張：左に追加箇所の一覧、右にコード。 */
+.code-extend { display: grid; grid-template-columns: 270px minmax(0, 1fr); gap: 14px; align-items: start; margin-top: 4px }
+.code-extend-steps { display: grid; gap: 10px }
+.code-extend-steps > div { padding: 8px 10px; border-left: 4px solid #6333CC; opacity: .4 }
+.code-extend-steps > div.on { background: #e7defa; opacity: 1 }
+.code-extend-steps > div.base { border-color: #bbb; opacity: .7 }
+.slidev-layout .code-extend-steps p { margin: 0; font-size: 15px; line-height: 1.55 }
+.slidev-layout .code-extend pre.slidev-code { margin: 0; padding: 8px; font-size: 12.5px !important; line-height: 18px !important; font-variant-ligatures: none }
+
+.retry-code { display: grid; gap: 8px; min-width: 0 }
+
+/* 掃引結果：左に応答図、右にピーク表。 */
+.sweep-results { display: grid; grid-template-columns: 380px minmax(0, 1fr); gap: 18px; align-items: center; margin-top: 12px }
+.sweep-results img { width: 100% }
+.slidev-layout .sweep-results table { width: 100%; font-size: 14px; line-height: 1.4 }
+.slidev-layout .sweep-results table :is(th, td) { padding: 6px 4px; text-align: right }
+.slidev-layout .sweep-results p { font-size: 15px; line-height: 1.6 }
+
+/* 目的スライド：要点の下に解析の流れを横一列で示す。 */
+.slidev-layout .objective > p { font-size: 20px }
+.slidev-layout .objective ul { font-size: 16px }
+.objective-flow { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: 8px }
+.objective-flow figure { display: grid; justify-items: center; gap: 4px; margin: 0 }
+.objective-flow svg { width: 190px }
+.objective-flow img { height: 150px }
+.objective-flow figcaption { font-size: 14px; font-weight: 700 }
+.objective-box { padding: 14px; border: 2px solid #6333CC; font-size: 15px; font-weight: 700; text-align: center }
+
+/* 線形解析コードの全体像：左に物理の式、右に元の行番号付きコード。 */
+.code-overview { display: grid; grid-template-columns: 270px minmax(0, 1fr); gap: 12px; align-items: start }
+.code-overview-physics > div { padding: 5px 8px; border-left: 3px solid transparent; opacity: .4 }
+.code-overview-physics > div.on { border-color: #6333CC; opacity: 1 }
+.slidev-layout .code-overview-physics p { margin: 0 0 3px; font-size: 12px; line-height: 1.5 }
+.slidev-layout .code-overview pre.slidev-code { margin: 0; padding: 6px 4px; overflow: hidden; font-size: 10px !important; line-height: 11.5px !important; font-variant-ligatures: none }
+.slidev-layout .code-overview .line::before { display: inline-block; width: 46px; margin-right: 8px; text-align: right; color: #77717f; content: "" }
+.slidev-layout .code-overview .line.highlighted { background: #e7defa }
+.slidev-layout .code-overview .line:nth-child(2)::before { content: "192" }
+.slidev-layout .code-overview .line:nth-child(3)::before { content: "199" }
+.slidev-layout .code-overview .line:nth-child(4)::before { content: "206" }
+.slidev-layout .code-overview .line:nth-child(5)::before { content: "207" }
+.slidev-layout .code-overview .line:nth-child(6)::before { content: "214" }
+.slidev-layout .code-overview .line:nth-child(8)::before { content: "217–220" }
+.slidev-layout .code-overview .line:nth-child(9)::before { content: "223–224" }
+.slidev-layout .code-overview .line:nth-child(10)::before { content: "227–234" }
+.slidev-layout .code-overview .line:nth-child(11)::before { content: "236–243" }
+.slidev-layout .code-overview .line:nth-child(12)::before { content: "244–251" }
+.slidev-layout .code-overview .line:nth-child(13)::before { content: "253" }
+.slidev-layout .code-overview .line:nth-child(14)::before { content: "254–261" }
+.slidev-layout .code-overview .line:nth-child(16)::before { content: "277" }
+.slidev-layout .code-overview .line:nth-child(17)::before { content: "278" }
+.slidev-layout .code-overview .line:nth-child(18)::before { content: "279" }
+.slidev-layout .code-overview .line:nth-child(20)::before { content: "324" }
+.slidev-layout .code-overview .line:nth-child(21)::before { content: "327" }
+.slidev-layout .code-overview .line:nth-child(22)::before { content: "336" }
+.slidev-layout .code-overview .line:nth-child(23)::before { content: "337" }
+.slidev-layout .code-overview .line:nth-child(24)::before { content: "338" }
+.slidev-layout .code-overview .line:nth-child(25)::before { content: "340" }
+.slidev-layout .code-overview .line:nth-child(26)::before { content: "345" }
+.slidev-layout .code-overview .line:nth-child(27)::before { content: "352" }
+.slidev-layout .code-overview .line:nth-child(29)::before { content: "387" }
+.slidev-layout .code-overview .line:nth-child(30)::before { content: "388" }
+.slidev-layout .code-overview .line:nth-child(31)::before { content: "389" }
+.slidev-layout .code-overview .line:nth-child(32)::before { content: "426" }
+.slidev-layout .code-overview .line:nth-child(33)::before { content: "427" }
+.slidev-layout .code-overview pre.slidev-code * { font-variant-ligatures: none }
